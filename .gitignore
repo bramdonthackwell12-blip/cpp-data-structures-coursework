@@ -1,0 +1,25 @@
+# Build artifacts
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lst
+*.exp
+*.lib
+*.idb
+*.ipch
+*.tlog
+
+# VS directories
+.vs/
+Debug/
+Release/
+x64/
+x86/
+ipch/
+*.vcxproj.user
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
